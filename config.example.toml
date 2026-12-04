@@ -1,0 +1,15 @@
+# Kopie tohoto souboru použijte přes:  eshopshot --config config.toml --url https://eshop.cz/produkt/abc
+browser = "auto"            # auto | chrome | msedge
+locale = "cs-CZ"
+
+scroll_step_ratio = 0.8     # o kolik výšky okna se posouvá kolečkem (0.2–0.9); zbytek je překryv sousedních snímků
+scroll_settle_ms = 800      # čekání na lazy-load po každém posunu
+max_scroll_shots = 60       # pojistka proti nekonečnému scrollu na jedné stránce
+
+delay_ms = 1500             # pauza mezi načítáním stránek (šetrnost k eshopu)
+popup_wait_s = 3.0          # jak dlouho po načtení čekat na pop-upy
+cookie_policy = "accept"    # accept | reject_if_possible
+allow_force_hide = true     # poslední záchrana: skrýt překryv CSS (stránka se označí "ke kontrole")
+
+use_llm = false             # LLM vision záloha, vyžaduje ESHOPSHOT_LLM_API_KEY
+allowed_processes = ["chrome.exe", "msedge.exe", "winword.exe"]
