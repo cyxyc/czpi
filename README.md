@@ -67,6 +67,11 @@ Cílový počítač nepotřebuje Python ani instalaci, jen Chrome nebo Edge (Edg
 4. Výsledky najdete ve složce `output` vedle exe (když není zapisovatelná, v `Dokumenty\output`).
    Zastavení: soubor `STOP` ve složce běhu nebo zavření okna prohlížeče.
 
+Když se po spuštění nic neobjeví: aplikace při pádu zobrazí okno s chybou a uloží ji do `%TEMP%\eshopshot_crash.log`
+(Win+R → `%TEMP%`). Pokud nevznikne ani okno, ani log, exe zablokoval antivir/SmartScreen/AppLocker, nebo je zip
+rozbalený neúplně (rozbalte znovu celou složku `eshopshot`, včetně `_internal`). Při pádu během běhu hledejte
+`run.log` ve výstupní složce.
+
 Zkušební běh po prvním nasazení: libovolná krátká stránka, např. kontakty.
 Poznámky: použit je adresářový build (`--onedir`) místo `--onefile` (nerozbaluje se do TEMP, méně falešných poplachů
 antiviru). Nepodepsané exe může zablokovat SmartScreen/antivir/AppLocker – nechte ho podepsat nebo povolit IT.
